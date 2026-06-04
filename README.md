@@ -1,4 +1,4 @@
-# MP9: Cloud ETL Pipeline — AWS Glue, Athena, Tableau
+# Cloud ETL Pipeline — AWS Glue, Athena, Tableau
 
 ## Overview
 End-to-end data pipeline analyzing 471,167 airline flight records using AWS cloud services.
