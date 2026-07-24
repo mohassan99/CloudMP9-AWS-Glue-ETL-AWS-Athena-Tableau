@@ -10,7 +10,7 @@ End-to-end data pipeline analyzing 471,167 airline flight records using AWS clou
   - Job 2: Timezone offset calculation (new derived column)
   - Job 3: Deduplication, route analysis, correlation analysis, time-of-day bucketing
 - **AWS Athena** — SQL queries for Christmas ORD departures, SFO→JFK stopover trips, and peak delay periods
-- **Tableau** — Symbol map, bar chart, scatter plot with filters
+- **Tableau** — Symbol map, bar chart, scatter plot with filters. [Flights-Visualization](https://public.tableau.com/app/profile/mohammad.mo./viz/MP9-Flights-Visualization/DestinationSizeMap)
 
 ## Key Results
 - 71,870 duplicate records removed
