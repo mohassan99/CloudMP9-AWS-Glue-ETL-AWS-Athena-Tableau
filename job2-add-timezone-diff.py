@@ -23,9 +23,7 @@ job.init(args["JOB_NAME"], args)
 # 1. Create a Glue client to access the Data Catalog API
 client = boto3.client('glue')
 
-# 2. Create a dynamic frame from AWS Glue catalog table. In the following lines
-# use the create_dynamic_frame.from_catalog() API of the GlueContext class. Use
-# the Glue catalog database and table name (output of job 1) as arguments.
+# 2. Load the output of job 1 from the Glue Data Catalog.
 dynamic_frame = glueContext.create_dynamic_frame.from_catalog(
     database = "flights",
     table_name = "flights-uncanceled"
@@ -40,9 +38,8 @@ df = dynamic_frame.toDF()
 # difference between the arrival and departure airports. You may need to check the
 # data type when doing the time zone difference calculations to get the correct values.
 
-# time_zone_difference = (col("scheduled_arrival / 100)*60 + (col("scheduled_arrival % 100) - ((col("scheduled_departure / 100)*60 + (col("scheduled_departure % 100) + col("scheduled_time)%(24*60)
-# This needs to be a new DataFrame column using withColumn(), not a standalone variable.
-# And column references in PySpark expressions use col("column_name") not col("column_name when inside withColumn.
+# time_zone_difference = arrival minutes-of-day minus (departure minutes-of-day + scheduled_time) mod 1440,
+# wrapped into the range [-720, 720]. Built with withColumn() so it becomes a new DataFrame column.
 
 df = df.withColumn("time_zone_difference", 
     floor(col("scheduled_arrival") / 100) * 60 + (col("scheduled_arrival") % 100)
@@ -126,7 +123,7 @@ sink.setCatalogInfo(
 sink.setFormat("json")
 
 # 14. Write data into S3 bucket using writeFrame()
-sink.writeFrame("dynamic_frame")
+sink.writeFrame(dynamic_frame)
 
 
 # Commit job
