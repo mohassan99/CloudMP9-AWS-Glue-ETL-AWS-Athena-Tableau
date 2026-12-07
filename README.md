@@ -17,3 +17,10 @@ End-to-end data pipeline analyzing 471,167 airline flight records using AWS clou
 - Highest departure delay correlation: `day`
 - Peak delay period: `Night` (avg 50 min)
 - Top route: SFO-LAX (1,333 flights)
+
+## Files
+- `job2-add-timezone-diff.py` — Glue job 2: adds `time_zone_difference` and updates the Data Catalog schema
+- `job3-all-tasks.py` — Glue job 3: deduplication, top routes, delay correlations, time-of-day buckets
+- `Flights-Visualization.twb` — Tableau workbook
+
+Job 1 and the Athena SQL queries are not included. S3 bucket names are placeholders; the flight data is not included.

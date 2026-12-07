@@ -1,0 +1,1591 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location id='Flights-Visualization' path='/workbooks' revision='1.3' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='query1' inline='true' name='federated.0xhq6nt0t66wyc1gmm1mu0y36pri' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='query1' name='textscan.07uuk0q1y985ey1a1i5v30il1j57'>
+            <connection class='textscan' directory='C:/Users/mohas/Downloads' filename='query1.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.07uuk0q1y985ey1a1i5v30il1j57' name='query1.csv' table='[query1#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='airline' ordinal='0' />
+            <column datatype='string' name='origin_airport' ordinal='1' />
+            <column datatype='string' name='destination_airport' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[query1.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>airline</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[airline]</local-name>
+            <parent-name>[query1.csv]</parent-name>
+            <remote-alias>airline</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[query1.csv_2A062503062B41C294A28CBEF969F237]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>origin_airport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[origin_airport]</local-name>
+            <parent-name>[query1.csv]</parent-name>
+            <remote-alias>origin_airport</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[query1.csv_2A062503062B41C294A28CBEF969F237]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destination_airport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[destination_airport]</local-name>
+            <parent-name>[query1.csv]</parent-name>
+            <remote-alias>destination_airport</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[query1.csv_2A062503062B41C294A28CBEF969F237]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='query1.csv' datatype='table' name='[__tableau_internal_object_id__].[query1.csv_2A062503062B41C294A28CBEF969F237]' role='measure' type='quantitative' />
+      <column caption='Airline' datatype='string' name='[airline]' role='dimension' type='nominal' />
+      <column caption='Destination Airport' datatype='string' name='[destination_airport]' role='dimension' semantic-role='[Airport].[Name]' type='nominal' />
+      <column caption='Origin Airport' datatype='string' name='[origin_airport]' role='dimension' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/mohas/AppData/Local/Temp/TableauTemp/#TableauTemp_0v48m3410pojrg18n4fm31s33wg1.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='04/27/2026 03:46:16 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>airline</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[airline]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>airline</remote-alias>
+              <ordinal>0</ordinal>
+              <family>query1.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[query1.csv_2A062503062B41C294A28CBEF969F237]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>origin_airport</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[origin_airport]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>origin_airport</remote-alias>
+              <ordinal>1</ordinal>
+              <family>query1.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[query1.csv_2A062503062B41C294A28CBEF969F237]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>destination_airport</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[destination_airport]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>destination_airport</remote-alias>
+              <ordinal>2</ordinal>
+              <family>query1.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>99</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[query1.csv_2A062503062B41C294A28CBEF969F237]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='query1.csv' id='query1.csv_2A062503062B41C294A28CBEF969F237'>
+            <properties context=''>
+              <relation connection='textscan.07uuk0q1y985ey1a1i5v30il1j57' name='query1.csv' table='[query1#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='airline' ordinal='0' />
+                  <column datatype='string' name='origin_airport' ordinal='1' />
+                  <column datatype='string' name='destination_airport' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='query2' inline='true' name='federated.1wp1bqo0sg8tuo18j2alv05kt1bj' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='query2' name='textscan.1tkej0f13kdo2r1gl75jj09q03n6'>
+            <connection class='textscan' directory='C:/Users/mohas/Downloads' filename='query2.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1tkej0f13kdo2r1gl75jj09q03n6' name='query2.csv' table='[query2#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='airline' ordinal='0' />
+            <column datatype='string' name='origin_airport' ordinal='1' />
+            <column datatype='string' name='stopover_airport' ordinal='2' />
+            <column datatype='string' name='destination_airport' ordinal='3' />
+            <column datatype='real' name='origin_departure_delay' ordinal='4' />
+            <column datatype='real' name='stopover_arrival_delay' ordinal='5' />
+            <column datatype='real' name='stopover_departure_delay' ordinal='6' />
+            <column datatype='real' name='destination_arrival_delay' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>airline</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[airline]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>airline</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>origin_airport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[origin_airport]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>origin_airport</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stopover_airport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[stopover_airport]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>stopover_airport</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destination_airport</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[destination_airport]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>destination_airport</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>origin_departure_delay</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[origin_departure_delay]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>origin_departure_delay</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stopover_arrival_delay</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[stopover_arrival_delay]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>stopover_arrival_delay</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stopover_departure_delay</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[stopover_departure_delay]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>stopover_departure_delay</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destination_arrival_delay</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[destination_arrival_delay]</local-name>
+            <parent-name>[query2.csv]</parent-name>
+            <remote-alias>destination_arrival_delay</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='query2.csv' datatype='table' name='[__tableau_internal_object_id__].[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]' role='measure' type='quantitative' />
+      <column caption='Airline' datatype='string' name='[airline]' role='dimension' type='nominal' />
+      <column caption='Destination Airport' datatype='string' name='[destination_airport]' role='dimension' type='nominal' />
+      <column caption='Destination Arrival Delay' datatype='real' name='[destination_arrival_delay]' role='measure' type='quantitative' />
+      <column caption='Origin Airport' datatype='string' name='[origin_airport]' role='dimension' type='nominal' />
+      <column caption='Origin Departure Delay' datatype='real' name='[origin_departure_delay]' role='measure' type='quantitative' />
+      <column caption='Stopover Airport' datatype='string' name='[stopover_airport]' role='dimension' type='nominal' />
+      <column caption='Stopover Arrival Delay' datatype='real' name='[stopover_arrival_delay]' role='measure' type='quantitative' />
+      <column caption='Stopover Departure Delay' datatype='real' name='[stopover_departure_delay]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/mohas/AppData/Local/Temp/TableauTemp/#TableauTemp_1opmhl11gwt9s819157d21f8gie3.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='04/27/2026 03:47:30 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>airline</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[airline]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>airline</remote-alias>
+              <ordinal>0</ordinal>
+              <family>query2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>origin_airport</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[origin_airport]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>origin_airport</remote-alias>
+              <ordinal>1</ordinal>
+              <family>query2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stopover_airport</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[stopover_airport]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stopover_airport</remote-alias>
+              <ordinal>2</ordinal>
+              <family>query2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>destination_airport</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[destination_airport]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>destination_airport</remote-alias>
+              <ordinal>3</ordinal>
+              <family>query2.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>origin_departure_delay</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[origin_departure_delay]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>origin_departure_delay</remote-alias>
+              <ordinal>4</ordinal>
+              <family>query2.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>147</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stopover_arrival_delay</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[stopover_arrival_delay]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stopover_arrival_delay</remote-alias>
+              <ordinal>5</ordinal>
+              <family>query2.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>176</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stopover_departure_delay</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[stopover_departure_delay]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stopover_departure_delay</remote-alias>
+              <ordinal>6</ordinal>
+              <family>query2.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>128</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>destination_arrival_delay</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[destination_arrival_delay]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>destination_arrival_delay</remote-alias>
+              <ordinal>7</ordinal>
+              <family>query2.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>162</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='query2.csv' id='query2.csv_AFDA8C9DC8854F28B2C4F63979EC5419'>
+            <properties context=''>
+              <relation connection='textscan.1tkej0f13kdo2r1gl75jj09q03n6' name='query2.csv' table='[query2#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='airline' ordinal='0' />
+                  <column datatype='string' name='origin_airport' ordinal='1' />
+                  <column datatype='string' name='stopover_airport' ordinal='2' />
+                  <column datatype='string' name='destination_airport' ordinal='3' />
+                  <column datatype='real' name='origin_departure_delay' ordinal='4' />
+                  <column datatype='real' name='stopover_arrival_delay' ordinal='5' />
+                  <column datatype='real' name='stopover_departure_delay' ordinal='6' />
+                  <column datatype='real' name='destination_arrival_delay' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Destination Size Map'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query1' name='federated.0xhq6nt0t66wyc1gmm1mu0y36pri' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0xhq6nt0t66wyc1gmm1mu0y36pri'>
+            <column caption='Airline' datatype='string' name='[airline]' role='dimension' type='nominal' />
+            <column-instance column='[airline]' derivation='Count' name='[cnt:airline:qk]' pivot='key' type='quantitative' />
+            <column caption='Destination Airport' datatype='string' name='[destination_airport]' role='dimension' semantic-role='[Airport].[Name]' type='nominal' />
+            <column-instance column='[destination_airport]' derivation='None' name='[none:destination_airport:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[Longitude (generated)]' field-type='quantitative' max='-2653979.8573125601' min='-18293127.730842955' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[Latitude (generated)]' field-type='quantitative' max='9124273.8451170772' min='1715408.9208638435' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <size column='[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[cnt:airline:qk]' />
+              <lod column='[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[none:destination_airport:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[Latitude (generated)]</rows>
+        <cols>[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{8A8070BF-E517-4446-9E03-25E76939DD31}' />
+    </worksheet>
+    <worksheet name='Stopover Bar'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query2' name='federated.1wp1bqo0sg8tuo18j2alv05kt1bj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1wp1bqo0sg8tuo18j2alv05kt1bj'>
+            <column-instance column='[stopover_airport]' derivation='Count' name='[cnt:stopover_airport:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[stopover_airport]' derivation='None' name='[none:stopover_airport:nk]' pivot='key' type='nominal' />
+            <column caption='Stopover Airport' datatype='string' name='[stopover_airport]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]' value='108' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</rows>
+        <cols>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</cols>
+      </table>
+      <simple-id uuid='{B902D1DC-D2C6-4590-BD5E-B425F1766AD4}' />
+    </worksheet>
+    <worksheet name='Stopover Departure vs Destination Arrival Delays'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='query2' name='federated.1wp1bqo0sg8tuo18j2alv05kt1bj' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1wp1bqo0sg8tuo18j2alv05kt1bj'>
+            <column caption='Destination Arrival Delay' datatype='real' name='[destination_arrival_delay]' role='measure' type='quantitative' />
+            <column-instance column='[destination_arrival_delay]' derivation='None' name='[none:destination_arrival_delay:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[stopover_departure_delay]' derivation='None' name='[none:stopover_departure_delay:qk]' pivot='key' type='quantitative' />
+            <column caption='Stopover Departure Delay' datatype='real' name='[stopover_departure_delay]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:destination_arrival_delay:qk]' included-values='in-range'>
+            <min>110.0</min>
+            <max>220.0</max>
+          </filter>
+          <filter class='quantitative' column='[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_departure_delay:qk]' included-values='in-range'>
+            <min>200.0</min>
+            <max>260.0</max>
+          </filter>
+          <slices>
+            <column>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_departure_delay:qk]</column>
+            <column>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:destination_arrival_delay:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:destination_arrival_delay:qk]</rows>
+        <cols>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_departure_delay:qk]</cols>
+      </table>
+      <simple-id uuid='{92EE2F59-7651-4BFB-895E-9FC3860C9B06}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='51'>
+    <window class='worksheet' name='Destination Size Map'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[cnt:airline:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0xhq6nt0t66wyc1gmm1mu0y36pri].[none:airline:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{67268C53-F31D-4AF2-9AE1-06FF3085D7BA}' />
+    </window>
+    <window class='worksheet' name='Stopover Bar'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <selection-collection>
+          <tuple-selection>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>5</value>
+                <value>&quot;SLC&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>38</value>
+                <value>&quot;SEA&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>104</value>
+                <value>&quot;PHX&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>64</value>
+                <value>&quot;ORD&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>17</value>
+                <value>&quot;MSP&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>58</value>
+                <value>&quot;MIA&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>5</value>
+                <value>&quot;LGB&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>500</value>
+                <value>&quot;LAX&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>57</value>
+                <value>&quot;LAS&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>1</value>
+                <value>&quot;HNL&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>71</value>
+                <value>&quot;FLL&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>11</value>
+                <value>&quot;DTW&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>57</value>
+                <value>&quot;DFW&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>91</value>
+                <value>&quot;CLT&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>60</value>
+                <value>&quot;BOS&quot;</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  </x-fields>
+                  <y-fields>
+                    <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                  </y-fields>
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[cnt:stopover_airport:qk]</field>
+                  <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>138</value>
+                <value>&quot;ATL&quot;</value>
+              </tuple>
+            </tuple-reference>
+          </tuple-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_airport:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{A254F11F-19E7-4E27-B30F-99FE5F894641}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Stopover Departure vs Destination Arrival Delays'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:destination_arrival_delay:qk]</field>
+            <field>[federated.1wp1bqo0sg8tuo18j2alv05kt1bj].[none:stopover_departure_delay:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BACC0B92-DECA-42A1-B706-3C9977A06497}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Destination Size Map' width='192'>
+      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
+      RK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Stopover Bar' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Stopover Departure vs Destination Arrival Delays' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
