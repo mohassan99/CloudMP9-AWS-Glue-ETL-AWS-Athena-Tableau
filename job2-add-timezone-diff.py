@@ -19,8 +19,6 @@ glueContext = GlueContext(sc)
 job = Job(glueContext)
 job.init(args["JOB_NAME"], args)
 
-# Begin TODOs - add your code starting from here. Comments
-# are provided for each statement that you may need to add.
 
 # 1. Create a Glue client to access the Data Catalog API
 client = boto3.client('glue')
@@ -110,7 +108,7 @@ client.update_table(
 # stored. Use the getSink() API of the GlueContext class.
 sink = glueContext.getSink(
     connection_type="s3",
-    path="s3://mp9-flights-tableau-635245520742-us-east-1-an/flights-timezone/",
+    path="s3://<your-s3-bucket>/flights-timezone/",
     enableUpdateCatalog=True,
     updateBehavior="UPDATE_IN_DATABASE",
     database="flights",
@@ -130,7 +128,6 @@ sink.setFormat("json")
 # 14. Write data into S3 bucket using writeFrame()
 sink.writeFrame("dynamic_frame")
 
-# End TODOs
 
 # Commit job
 job.commit()

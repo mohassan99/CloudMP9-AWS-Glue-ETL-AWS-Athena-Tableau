@@ -50,7 +50,7 @@ df_routes = df_dedup.withColumn("Route", concat(col("origin_airport"), lit("-"),
 top10 = df_routes.groupBy("Route").count().orderBy(col("count").desc()).limit(10)
 top10.show()
 top10.coalesce(1).write.mode("overwrite").option("header", "true").csv(
-    "s3://mp9-flights-tableau-635245520742-us-east-1-an/job3-top10-routes/"
+    "s3://<your-s3-bucket>/job3-top10-routes/"
 )
 
 # Task 3: Correlation
@@ -84,7 +84,7 @@ df_final = df_dedup.withColumn(
 # Write final output to new S3 folder
 sink = glueContext.getSink(
     connection_type="s3",
-    path="s3://mp9-flights-tableau-635245520742-us-east-1-an/flights-final/",
+    path="s3://<your-s3-bucket>/flights-final/",
     enableUpdateCatalog=True,
     updateBehavior="UPDATE_IN_DATABASE"
 )
